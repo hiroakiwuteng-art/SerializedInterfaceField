@@ -1,0 +1,18 @@
+{
+    "name": "SerializedInterfaceField.Editor",
+    "rootNamespace": "",
+    "references": [
+        "GUID:7627d81f20b5fe843bb27382a8112f7f"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

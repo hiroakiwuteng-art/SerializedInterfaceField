@@ -1,0 +1,22 @@
+{
+  "name": "com.hiro.serialized-interface-field",
+  "version": "0.1.0",
+  "license": "MIT",
+  "author": {
+    "name": "Hiro"
+  },
+  "displayName": "Serialized Interface Field",
+  "description": "Assign Unity objects to interface fields, arrays, lists, and dictionaries in the Inspector.",
+  "unity": "6000.6",
+  "unityRelease": "12f1",
+  "dependencies": {
+    "com.unity.nuget.mono-cecil": "1.11.6"
+  },
+  "samples": [
+    {
+      "displayName": "Interface References",
+      "description": "Assign a component to interface fields and collections in the Inspector.",
+      "path": "Samples~/InterfaceReferences"
+    }
+  ]
+}
